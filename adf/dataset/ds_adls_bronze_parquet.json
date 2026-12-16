@@ -1,0 +1,28 @@
+{
+	"name": "ds_adls_bronze_parquet",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_landing",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"p_entity_folder": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"folderPath": {
+					"value": "@concat('bronze/', dataset().p_entity_folder)",
+					"type": "Expression"
+				},
+				"fileSystem": "healthcare-lakehouse"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	}
+}
