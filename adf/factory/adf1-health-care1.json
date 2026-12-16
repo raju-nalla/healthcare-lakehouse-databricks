@@ -1,0 +1,16 @@
+{
+	"name": "adf1-health-care1",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "bbed94d1-6eaf-4f5b-9393-74dc226b02bf",
+		"tenantId": "17835d14-7171-451b-96df-50feca441aaa"
+	}
+}
