@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Healthcare datasets & local medallion folders
+*.csv
+*.json
+*.ndjson
+*.parquet
+*.avro
+*.zip
+data/
+landing/
+bronze/
+silver/
+gold/
+
